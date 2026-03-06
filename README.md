@@ -2,6 +2,8 @@
 
 This setup is optimized for **CachyOS/Arch Linux** using a daemon-based architecture to achieve **near-instant transcription** (1-2 seconds) by keeping the model loaded in GPU memory.
 
+> **Reference hardware:** Developed and tuned on an **NVIDIA GTX 1660 Super (6 GB VRAM)**. The default presets (Tiny/Base in int8/fp16) are chosen to work efficiently within this VRAM budget. Cards with more VRAM can use larger models (Medium, Large-v3).
+
 ## 🚀 Key Features
 - **Zero Startup Lag**: The model stays in VRAM, eliminating the 14s initial load time.
 - **System Tray GUI**: Visual feedback (Gray/Red/Blue/Green) and model selection menu.
@@ -39,4 +41,4 @@ python whisperx-tray.py
 | **🏆 Studio** | large-v3| fp16 | Maximum accuracy (10GB VRAM) |
 
 ---
-*Optimized by Antigravity AI for CachyOS + KDE Plasma.*
+*Developed and tuned on an NVIDIA GTX 1660 Super · CachyOS + Hyprland/KDE Plasma.*
