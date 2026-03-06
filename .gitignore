@@ -1,0 +1,24 @@
+# Audio files
+*.wav
+*.mp3
+
+# Logs
+*.log
+/tmp/whisperx_*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Config
+/tmp/whisperx_config
+/tmp/whisperx_status
+/tmp/whisperx_request
+/tmp/whisperx_response
+
+# Git
+.git/

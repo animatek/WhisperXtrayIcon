@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=WhisperX Dictado
+Exec=python %h/whisperx-arch/whisperx-tray.py
+Icon=mic-on
+Type=Application
+Categories=Utility;Multimedia;
+Comment=Dictado por voz instantáneo usando WhisperX y CUDA
+Terminal=false
+StartupNotify=false
